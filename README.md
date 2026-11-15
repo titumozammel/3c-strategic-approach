@@ -4,18 +4,20 @@
 
 *A focused approach for deciding where organizational attention should go (Source, Dependency, or Constraint) before choosing what to change.*
 
+*The heading is a slogan, not a claim. What 3C does and does not show is set out in the precision statement below.*
+
 **Md. Mozammel Hoque**  
 *Independent Management Researcher · Originator of Human Energy Economics (HEE)*
 
 **Version 1.0 — Companion framework**  
-**Revision date: 31 October 2026**  
+**Initial publication date: 31 October 2026**  
 [HEE Core](https://github.com/titumozammel/human-energy-economics) · [Author profile](https://github.com/titumozammel) · [HEE Case Studies](https://github.com/titumozammel/hee-case-studies) · [OSF](https://github.com/titumozammel/operational-silence-framework) · [3C](https://github.com/titumozammel/3c-strategic-approach) · [5R Cascade](https://github.com/titumozammel/5r-cascade-framework) · [HEEn](https://github.com/titumozammel/human-energy-enablement) · [EES](https://github.com/titumozammel/execution-excellence-system)
 
-> **Precision statement.** The 3C Strategic Approach is HEE’s proposed approach for deciding where to look (at a Source, a Dependency, or a Constraint) before choosing what to change about a condition that affects application and execution. It does not establish that selecting a context improves a diagnosis or an intervention, that the three contexts are distinct, that assessors can classify them reliably, or that any condition it surfaces is a problem. Those are questions for evidence, and the literature-positioning test that would show how far 3C differs from established methods has not been run.
+> **Precision statement.** The 3C Strategic Approach is HEE’s practice-driven approach for deciding where to look (at a Source, a Dependency, or a Constraint) before choosing what to change about a condition that affects application and execution. It does not establish that selecting a context improves a diagnosis or an intervention, that the three contexts are distinct, that assessors can classify them reliably, or that any condition it surfaces is a problem. Those are questions for evidence, and the literature-positioning test that would show how far 3C differs from established methods has not been run.
 
-> **Evidence status.** 3C is a [practice-driven](https://github.com/titumozammel/human-energy-economics#4-core-definitions) framework, derived from the author’s practice. Its three contexts, question prompts, selection procedure, and continuing disciplines are proposals that require testing. Established work on constraint management, causal analysis, and dependency analysis informs the framework; it does not validate 3C’s particular combination or show that 3C adds decision value beyond those methods. The author originated HEE and 3C and has a commercial interest disclosed below. The AKG cases are author-reported practice accounts and are not tests of 3C. The references are a starting map, not a literature review. The [HEE Core README](https://github.com/titumozammel/human-energy-economics) governs shared terminology where the documents differ.
+> **Evidence status.** 3C is a [practice-driven](https://github.com/titumozammel/human-energy-economics#4-core-definitions) framework, derived from the author’s practice. Its three contexts, question prompts, selection procedure, and continuing disciplines are proposals that require testing. Established work on constraint management, causal analysis, and dependency analysis overlaps with the framework in places; it does not validate 3C’s particular combination or show that 3C adds decision value beyond those methods. The author originated HEE and 3C and has a commercial interest disclosed below. The cases in HEE Case Studies are examples from the author’s experience (author-reported) and are not tests of 3C. The [HEE Core README](https://github.com/titumozammel/human-energy-economics) governs shared terminology where the documents differ.
 
-> **Approach.** HEE does not treat management as a formula that fits every situation. It is a practice-derived way to organize inquiry. Each problem is investigated on its own terms, and practitioners use evidence and judgment to select, adapt, and review what fits the context. HEE supports evidence-informed judgment; it does not replace it.
+> **Approach.** HEE does not treat management as one formula for every situation. It is a way to organize your questions, and it comes from practice. Each problem is examined on its own terms. Practitioners use evidence and judgment to choose, adapt, and review what fits the context. HEE supports judgment that is based on evidence; it does not replace judgment.
 >
 > HEE draws on the author’s experience, knowledge, and wisdom, including applications and observed results reported by the author. Its broader claims about reliability, effectiveness, and added value remain open to independent testing, and the research sections state what would narrow or retire them. Readers are invited to test HEE in their own setting and, if they do not see the result they expect, to write to the author (see the author’s note).
 
@@ -23,9 +25,14 @@
 >
 > In 3C this shows as choosing the lens that fits the situation, because similar symptoms do not automatically justify the same solution.
 
-**Evidence labels:** **[E]** existing research; **[A]** adaptation of existing ideas; **[P]** proposed and untested; **[H]** practice heuristic; **[Illustrative]** invented example. A label describes the status of a claim, not its certainty in every setting. **Unknown** means the available evidence does not support a defensible determination. **Not recorded** means this edition contains no record; it does not mean the event never occurred or that no record exists elsewhere.
+**How to read the status of 3C**
 
-**Start here:** [Reader’s guide](#readers-guide) · [Use it today](#use-it-today) · [HEE in four questions](#hee-in-four-questions) · [The Decision Point](#the-decision-point) · [Reader routes](#reader-routes) · [Owner view](#owner-view-one-page) · [Find your question](#find-your-question) · [The three contexts](#the-three-contexts) · [Definitions](#definitions-and-distinctions) · [Worked example](#one-case-from-question-to-review) · [Choosing a context](#choosing-a-context) · [Legitimate conditions](#legitimate-conditions-and-necessary-controls) · [Boundaries](#boundaries-and-architecture) · [Theory](#theory-and-contribution) · [Research](#research-agenda-and-tests) · [Go further](#go-further) · [License](#license)
+- **Labels:** **[H]** marks a practice heuristic, a rule of thumb from practice. **[Illustrative]** marks an invented example, not reported evidence. **[P]** marks a specific construct, relationship, or claim that remains untested. Labels are used sparingly: practical instructions and HEE’s practice origin carry none. A label describes the status of a claim, not its certainty in every setting.
+- **Unknown and Not recorded:** **Unknown** means the available evidence does not support a defensible determination. **Not recorded** means this edition contains no record; it does not mean the event never occurred or that no record exists elsewhere.
+- **What would change 3C:** see [Open questions](#research-agenda-and-tests). What would narrow or retire 3C is in [Research notes](https://github.com/titumozammel/human-energy-economics/blob/HEAD/RESEARCH_NOTES.md#3c-research-agenda-and-tests).
+- **What 3C is not:** not validated, not shown to be better than established methods of constraint management, causal analysis, or dependency analysis, and not a clinical, compliance, or audit tool.
+
+**Start here:** **[Use it today](#use-it-today)** is the front door: three questions and a worked example. Then use the [Reader’s guide](#readers-guide) for your role, or [Find your question](#find-your-question). The other sections, such as [Definitions](#definitions-and-distinctions), [Open questions](#research-agenda-and-tests), and [License](#license), are reached from these.
 
 ## Reader's guide
 
@@ -37,19 +44,26 @@ When several things seem wrong, the hardest question is where to look first. Thi
 | **CEO, C-suite, and owners** | A way to decide where to look first when several things seem wrong | [Use it today](#use-it-today), [Owner view: one page](#owner-view-one-page). Then skim: [The three contexts](#the-three-contexts) | Describe one signal without a cause, then apply the three lenses | 15 min |
 | **Operations managers and team leaders** | Three named lenses (Source, Dependency, Constraint) for a recurring problem | [3C in practice: four short cases](#3c-in-practice-four-short-cases), [Choosing a context](#choosing-a-context). Then skim: [Questions before optimization](#questions-before-optimization) | Pick one recurring problem and record why each lens may or may not apply | 25 min |
 | **Practitioners and consultants** | A context-selection discipline that stays separate from causal conclusions | [Choosing a context](#choosing-a-context), [One case from question to review](#one-case-from-question-to-review). Then skim: [Working principles](#working-principles), [What 3C can and cannot say about capacity, Human Energy, and experience](#what-3c-can-and-cannot-say-about-capacity-human-energy-and-experience) | Run the choice-of-context steps on a live case and keep the alternatives open | 40 min |
-| **Academics** | A bounded contribution claim relative to constraint management, causal analysis, and dependency analysis | [Theory and contribution](#theory-and-contribution), [What 3C contributes](#what-3c-contributes). Then skim: [Boundaries and architecture](#boundaries-and-architecture) | State what 3C adds beyond those methods and what would narrow the claim | 25 min |
-| **Researchers** | A study design for context-selection agreement and incremental decision value | [Research agenda and tests](#research-agenda-and-tests), [Context coding sheet and first reliability check](#context-coding-sheet-and-first-reliability-check). Then skim: [Definitions and distinctions](#definitions-and-distinctions) | Plan the reliability check before testing downstream claims | 30 min |
+| **Researchers** | Open questions and how 3C could be tested | [Open questions](#research-agenda-and-tests), then [3C: research agenda and tests](https://github.com/titumozammel/human-energy-economics/blob/HEAD/RESEARCH_NOTES.md#3c-research-agenda-and-tests) in Research notes | Choose one open question and plan a fair test | 30 min |
 | **New to HEE** | What a lens is, and why a lens is not a cause | [Use it today](#use-it-today), [The three contexts](#the-three-contexts). Then skim: [HEE in four questions](#hee-in-four-questions) | Read the worked example and name one signal of your own | 10 min |
 
 *Times are suggested allocations, not measured; reading speeds differ. Take-aways describe what a reader can use, not an outcome this document can assure. The first useful step is a suggestion; the decision stays yours.*
 
+**Also useful for any role:** [The Decision Point](#the-decision-point) for judging a decision, and [HEE in four questions](#hee-in-four-questions) for the HEE frame before the detail here.
+
+**First step for every role:** write one line each for your Time, Object, and Location ([Start with your context](https://github.com/titumozammel/human-energy-economics#start-with-your-context-when-what-and-where)), then use the role row that fits.
+
 **Only five minutes?** Read [Use it today](#use-it-today), then [The three contexts](#the-three-contexts).
 
-**You can defer on a first reading:** the appendix on the descriptive progression and the research sections, unless you are an academic or researcher. Read the evidence-status summary before applying the guidance.
+**You can defer on a first reading:** the appendix on the descriptive progression, the Related approaches note, and the Open questions, unless you are a researcher. Read the evidence-status summary before applying the guidance.
 
 ## Use it today
 
+You do not need to know the rest of HEE to use this card. Start with one situation from your own work.
+
 **Use it when:** many things seem wrong and you do not know whether to look at where the problem comes from, what it depends on, or what blocks it.
+
+**Start with context:** When does the problem occur, what is it about, and where does it sit? The answers frame where you apply the three lenses: Source, Dependency, and Constraint. ([Start with your context](https://github.com/titumozammel/human-energy-economics#start-with-your-context-when-what-and-where))
 
 **Ask:**
 
@@ -80,6 +94,8 @@ When several things seem wrong, the hardest question is where to look first. Thi
 
 **Where it does not fit:** if the problem is already clear and has an owner, 3C adds little. Fix it. 3C helps with where to look; it does not carry out the change.
 
+**A useful next step:** before you act, ask the four [Decision Point](#the-decision-point) questions about your decision; afterwards record in a few lines what you saw, what you changed, and what you will check next cycle, then look again.
+
 **Go deeper:** [The three contexts](#the-three-contexts) · [The Decision Point](#the-decision-point) · [One case from question to review](#one-case-from-question-to-review)
 
 **Not sure this is the right tool?** [Find your situation](https://github.com/titumozammel/human-energy-economics#find-your-situation) lists six situations and the tool for each. · [HEE Core](https://github.com/titumozammel/human-energy-economics)
@@ -90,11 +106,11 @@ When several things seem wrong, the hardest question is where to look first. Thi
 
 **1. What is HEE?** Human Energy Economics (HEE) is a capacity lens informed by economic questions about scarcity, opportunity cost, renewal, and future value. It is a [practice-driven](https://github.com/titumozammel/human-energy-economics#4-core-definitions) management approach to organizational capacity and sustainable execution. The 3C Strategic Approach (3C) is the proposed approach for deciding where to look, at a Source, a Dependency, or a Constraint, before choosing what to change.
 
-**2. What does HEE contribute?** HEE proposes a connected way to examine what limits execution, trace the supporting evidence, and make decisions and their consequences reviewable. It separates whether capacity expenditure was *Justified?* from whether legitimate next-cycle demand is *Covered?* This is a proposed contribution, not an established finding or a demonstrated advantage over existing approaches. 3C adds three parallel lenses for framing a condition before a response is chosen.
+**2. What does HEE contribute?** HEE offers one connected way to ask three things: what limits execution, what evidence supports the answer, and whether others can review the decision and its results. It also asks two separate questions: was the capacity we used *Justified?*, and is the real demand of the next cycle *Covered?* This is a proposal. It is not yet an established finding, and it is not shown to be better than other approaches. 3C adds three parallel lenses for framing a condition before a response is chosen.
 
-**3. How do I apply it to my problem?** *Context shapes the route.* Start with the observable problem and the decision you need to make, then choose and combine **Diagnose** (investigate possible causes), **Establish** (gather the evidence needed for a defensible determination), and **Verify** (compare practice with a stated standard). These are complementary routes, not compulsory sequential stages; reconsider the route as evidence or conditions change. Every route depends on context and evidence. Use this document when the same visible problem could come from different conditions and you need to choose the right question first.
+**3. How do I apply it to my problem?** *Context shapes the route.* Start with the problem you can see and the decision you need to make. Then choose and combine three routes: **Diagnose** (look for possible causes), **Establish** (collect the evidence you need for a sound conclusion), and **Verify** (compare what is done with a stated standard). The routes work together; you do not have to follow them in order. Change the route when the evidence or the conditions change. Every route depends on context and evidence. Use this document when the same visible problem could come from different conditions and you need to choose the right question first. The Core’s signature question is: *What prevents the capability we have from becoming execution—and what must change next?*
 
-**4. How should I use HEE?** Use HEE as a practical way to ask better questions and review decisions with your own evidence and judgment. It supports inquiry; it does not replace specialist judgment. Check in your own case whether choosing a context improves the diagnosis or the intervention, whether the three contexts are distinct in practice, and whether others classify them the same way. The [HEE Core README](https://github.com/titumozammel/human-energy-economics) holds the full definitions, evidence, and limits.
+**4. How should I use HEE?** Use HEE to ask better questions and to review decisions with your own evidence and judgment. It supports your thinking; it does not replace expert judgment. Check in your own case whether choosing a context improves the diagnosis or the intervention, whether the three contexts are distinct in practice, and whether others classify them the same way. The [HEE Core README](https://github.com/titumozammel/human-energy-economics) holds the full definitions, evidence, and limits.
 
 ## The question 3C answers
 
@@ -115,8 +131,7 @@ The question opens an inquiry. It does not assume that the condition is a defect
 | Owner or executive | [Owner view](#owner-view-one-page), then [Legitimate conditions](#legitimate-conditions-and-necessary-controls) | A named condition, the context under examination, the evidence still missing, an accountable owner, and a review date |
 | Practitioner or manager | [Worked example](#one-case-from-question-to-review), then [Choosing a context](#choosing-a-context) | The contexts the evidence supports, the next inquiry priority and why, the alternatives still open, and the proportionate, decision-relevant evidence needed to resolve the uncertainty |
 | Auditor or governance lead | [Legitimate conditions](#legitimate-conditions-and-necessary-controls) | A purpose-and-safeguards check before any control or dependency is changed |
-| Academic | [Theory and contribution](#theory-and-contribution) | A bounded contribution claim and its relationship to constraint management, causal analysis, and dependency analysis |
-| Researcher | [Research agenda and tests](#research-agenda-and-tests), then the [coding sheet](#context-coding-sheet-and-first-reliability-check) | A study question, competing explanations, measures, and narrowing or rejection criteria |
+| Researcher | [Open questions](#research-agenda-and-tests), then [Research notes](https://github.com/titumozammel/human-energy-economics/blob/HEAD/RESEARCH_NOTES.md#3c-research-agenda-and-tests) | The open questions, study designs, and what would narrow or retire 3C |
 | Functional lead (finance, HR, operations, IT, risk, and others) | The Core README’s [role answer cards](https://github.com/titumozammel/human-energy-economics#role-answer-cards-h) | A role-specific question about a condition, and the evidence to bring to its owner |
 | Learner | [The three contexts](#the-three-contexts), then the [worked example](#one-case-from-question-to-review) | The difference between a signal, a context, a diagnosis, and an intervention |
 
@@ -141,7 +156,7 @@ Read in sequence only if useful. Follow the question map when you have a specifi
 
 **Do not:** treat a signal as a diagnosis; remove an approval because it is slow; assume the first context that fits is the only one.
 
-What 3C has and has not shown is in the [evidence status](#3c-strategic-approach) and the [AKG relationship](#relationship-to-the-akg-practice-record).
+What 3C has and has not shown is in the [evidence status](#3c-strategic-approach) and the [AKG relationship](#relationship-to-the-hee-case-studies-practice-record).
 
 ## Find your question
 
@@ -154,22 +169,24 @@ What 3C has and has not shown is in the [evidence status](#3c-strategic-approach
 | Why does action wait on someone or something? | Examine a Dependency | Manager, owner | [Dependency](#dependency): signals of reliance on a person, approval, or system | Whether the dependency is necessary, protective, or restrictive |
 | What is stopping effective action? | Examine a Constraint | Owner, practitioner | [Constraint](#constraint): signals of a limit, and how to tell legitimate from avoidable | Whether the limit is legitimate, avoidable, or only believed |
 | Should I change this approval, rule, or control? | Test legitimacy first | Owner, auditor | [Legitimate conditions](#legitimate-conditions-and-necessary-controls): checking purpose and safeguards before changing a control | Whether to change, retain, or investigate |
-| How is 3C different from root cause analysis or the Theory of Constraints? | Position the proposal | Academic | [Theory](#theory-and-contribution) | Which contribution remains defensible |
+| How is 3C different from root cause analysis or the Theory of Constraints? | Position the proposal | Researcher | [Related approaches](#theory-and-contribution) | Which contribution remains defensible |
 | What do I do after choosing a context? | Hand off | Practitioner | [Boundaries](#boundaries-and-architecture): when the next step belongs to OSF, 5R, HEEn, or elsewhere | Whether the next step belongs to OSF, 5R, HEEn, or elsewhere |
 | How do four decision concepts apply to context selection? | Separate assessments | Owner, learner, auditor | [Four decision concepts](#the-decision-point) | What to improve and what evidence to review |
-| What do the AKG cases establish about 3C? | Judge practice evidence | Academic, practitioner | [AKG record](#relationship-to-the-akg-practice-record) | Whether an example informs a hypothesis or needs a new test |
-| What would support, narrow, or falsify 3C? | Design a fair test | Researcher | [Research tests](#research-agenda-and-tests) | Which study to run and what claim to revise |
+| What do the practice cases establish about 3C? | Judge practice evidence | Researcher, practitioner | [Case studies](#relationship-to-the-hee-case-studies-practice-record) | Whether an example informs a hypothesis or needs a new test |
+| What would support, narrow, or falsify 3C? | Design a fair test | Researcher | [Open questions](#research-agenda-and-tests) | Which study to run and what claim to revise |
 | Which HEE repository should I read next? | Route onward | All readers | [Go further](#go-further), the repository view | Where to continue without reading every repository |
 
 *Not sure where to begin? [Find your situation](https://github.com/titumozammel/human-energy-economics#find-your-situation) lists six situations and the tool for each.*
 
 ## The three contexts
 
+**Contexts and lenses.** In 3C, a *context* is one of three ways to look at a condition: Source, Dependency, or Constraint. Each is used as a lens. It is distinct from the Time, Object, and Location frame, within which the three lenses are applied.
+
 3C stands for three contexts: **Source · Dependency · Constraint**. The name counts contexts; only one of the three words begins with C.
 
 > **SOURCE · DEPENDENCY · CONSTRAINT**
 
-These are overlapping lenses, not sequential steps, and 3C is not a three-step process. These three are proposed as parallel lenses; whether they are distinct is what the distinctness test in [Research agenda and tests](#research-agenda-and-tests) is for. Here, distinct means distinguishable by the questions asked or the evidence requested, not mutually exclusive categories. A single condition may involve one context, two, or all three. A repeated approval, for example, can be a Dependency (action depends on it), a Source (it generates workload or delay), and a Constraint (it restricts timely action) at once. The purpose is to decide which context, or combination, deserves attention first, before choosing an intervention.
+These are overlapping lenses, not sequential steps, and 3C is not a three-step process. These three are proposed as parallel lenses; whether they are distinct is what the distinctness test in [Open questions](#research-agenda-and-tests) is for. Here, distinct means distinguishable by the questions asked or the evidence requested, not mutually exclusive categories. A single condition may involve one context, two, or all three. A repeated approval, for example, can be a Dependency (action depends on it), a Source (it generates workload or delay), and a Constraint (it restricts timely action) at once. The purpose is to decide which context, or combination, deserves attention first, before choosing an intervention.
 
 | Context | Working meaning | Governing question | Typical signals (not diagnoses) | The legitimate possibility to keep open |
 | --- | --- | --- | --- | --- |
@@ -207,7 +224,7 @@ These definitions follow the HEE Core README. Where 3C adds a term, it says so.
 | Condition change | A change to what generates, sustains, depends on, or restricts the condition | Not the same as an outcome; a changed condition may or may not change capacity |
 | Capacity effect | What a change in the condition does to usable capacity (measured, estimated, or merely expected) | The three are different; none is value |
 
-**A 3C Constraint is an inquiry lens, not a diagnosis.** In the Core’s provisional diagnostic vocabulary, the related conditions are the *Enablement Gap* (a blocked application of capability) and the *Artificial Constraint Condition* (a judgment about whether a restriction lacks a necessary and proportionate purpose). A 3C Constraint is not automatically either of them: the restriction may be legitimate, avoidable, or only believed, and the judgment comes from evidence, not from the lens.
+**A 3C Constraint is an inquiry lens, not a diagnosis.** In the Core’s diagnostic vocabulary, the related conditions are the *Enablement Gap* (a blocked application of capability) and the *Artificial Constraint Condition* (a judgment about whether a restriction lacks a necessary and proportionate purpose). A 3C Constraint is not automatically either of them: the restriction may be legitimate, avoidable, or only believed, and the judgment comes from evidence, not from the lens.
 
 Therefore: **Signal ≠ Diagnosis**, **Source ≠ Root Cause**, **Dependency ≠ Interdependence**, and **Context ≠ Cause ≠ Intervention**. These are related ideas, not interchangeable words.
 
@@ -222,9 +239,11 @@ Within HEE, consequential decisions along the pathway from capability to sustain
 3. **Decision Quality:** whether the choice was appropriate given what could reasonably be known.
 4. **Decision Outcome Quality:** what actually happened.
 
+**What counts as a decision.** In HEE, a decision is a choice about what to do, including waiting or taking no action. A reviewable decision records its reasons, evidence, and uncertainty in proportion to the stakes. A choice made without such a record is still a decision, but HEE cannot fully assess its basis; add the reasons and evidence if you want it reviewed.
+
 **Model boundary.** Decision Process Quality remains the core model’s conversion condition. These four definitions are complementary assessment lenses, not four additional conversion conditions or compulsory sequential stages.
 
-Assess these separately. A good outcome does not prove that the process or choice was sound; a poor outcome does not automatically establish that either was unsound. Context shapes every decision: its objective, legitimate demand, available evidence, constraints, alternatives, uncertainty, timing, and consequences.
+Assess these separately. A good outcome does not prove that the process or choice was sound; a poor outcome does not automatically establish that either was unsound. Context shapes every decision: its Time, Object, and Location, together with the legitimate demand, available evidence, constraints, alternatives, uncertainty, and consequences.
 
 **The Two Checks.** Apply the Two Checks proportionately to decisions affecting capacity:
 
@@ -274,11 +293,11 @@ A choice that led to a good result does not prove the context was well chosen, a
 | Dependency | Why does action depend on one manager’s approval? | Approval waits lengthen when the single approver is absent (queue records, two absences) | Measured in the sample; delay is associated with one person’s absence in two instances, not established as a cause |
 | Constraint | What does the limit prevent, and what does it protect? | Limit set years ago; reason and loss history **Not recorded** | The Constraint lens applies; the limit’s purpose, proportionality, and causal contribution remain **Unknown** |
 
-**Choice of context.** Dependency is provisionally primary because the queue records directly concern approval delay. Two absences provide limited evidence and do not establish causation. The Source estimate concerns request volume; both explanations remain open and may coexist. The Constraint lens also applies, while the limit’s purpose and proportionality remain Unknown. The limit may guard against fraud, so it is **not** raised before its purpose is known. *Next inquiry priority* is set separately: the Dependency first, because approval cover is cheap and reversible, while the limit’s purpose is asked of the risk owner in parallel.
+**Choice of context.** Dependency is provisionally primary because the queue records directly concern approval delay. Two absences provide limited evidence and do not establish causation. The Source estimate concerns why requests exceed the limit (an estimated 40% follow an earlier error); both explanations remain open and may coexist. The Constraint lens also applies, while the limit’s purpose and proportionality remain Unknown. The limit may guard against fraud, so it is **not** raised before its purpose is known. *Next inquiry priority* is set separately: the Dependency first, because approval cover is cheap and reversible, while the limit’s purpose is asked of the risk owner in parallel.
 
 **Proportionate discriminating evidence (an Establish route).** Classify the cause of every above-limit request in the sample; ask the risk owner for the limit’s purpose and loss history; compare waits when the approver is present and absent. Owner and decide-by date are recorded.
 
-**First reversible step.** Provide named approval cover for absences, a change to the Dependency that leaves the control in place, with a stop rule written before it starts.
+**First reversible step.** Provide named approval cover for absences, a change to the Dependency that leaves the control in place, with a stop rule written before it starts. The trial preserves the existing approval limit and exception controls while testing approval cover; the limit’s purpose and proportionality remain Unknown.
 
 **What would change this choice.** If most above-limit requests trace to billing errors, the Source becomes primary and the recurring demand moves to [OSF](https://github.com/titumozammel/operational-silence-framework) and [5R](https://github.com/titumozammel/5r-cascade-framework). If the limit proves protective and well sized, retain it. If agents lack authority or access that sits outside the approval, route to [HEEn](https://github.com/titumozammel/human-energy-enablement).
 
@@ -293,7 +312,7 @@ A choice that led to a good result does not prove the context was well chosen, a
 3. **Record what evidence is held for each** (a system record, direct observation, an owner’s report, an author-reported account), and what is Unknown or Not recorded.
 4. **Name a primary context and any secondary ones,** or record *Mixed* or *Unknown*. The primary context is the one with the strongest current evidence; it is a judgment to be revised, not a cause. Then record the **next inquiry priority** separately, using stakes, urgency, authority, reversibility, evidence gaps, and cost; it may differ from the primary context. Where inquiries are otherwise acceptable given urgency, stakes, and authority, prefer the lower-cost, more reversible option. Naming a primary context is not a decision to change anything: legitimacy is tested in the next step, before any change.
 5. **Test legitimacy before changing anything:** the purpose, the safeguards, and who owns the rule (see [Legitimate conditions](#legitimate-conditions-and-necessary-controls)).
-6. **Choose the inquiry route:** *Diagnose* (why is this happening), *Establish* (what evidence would let us decide), or *Verify* (does practice meet the standard).
+6. **Choose the inquiry route:** *Diagnose* (why is this happening), *Establish* (what evidence would let us decide), or *Verify* (does practice meet the standard). These are the same three routes as in the Core README and OSF. The Core’s six practitioner moves are the canonical process; the routes name the inquiry task, not a sequence.
 7. **Hand off with a stop rule:** to a disposition ([5R](https://github.com/titumozammel/5r-cascade-framework)), recurring demand ([OSF](https://github.com/titumozammel/operational-silence-framework)), enablement ([HEEn](https://github.com/titumozammel/human-energy-enablement)), or another mechanism, with a review date.
 8. **Review:** did the question change, did the evidence change, did the primary context change? Record what was learned.
 
@@ -394,7 +413,7 @@ Investigation may begin with a CX or EX signal and work back toward possible org
 
 ## Boundaries and architecture
 
-HEE is the provisional capacity lens informed by economic questions. **OEOS** is the proposed operating architecture; **HEMS**, **HEA**, **HERF**, and **HEDP** are Human Energy and capability-management components documented within the Core. These are proposed constructs, not validated systems. 3C is a lens for attention and inquiry, not an operating system, a diagnostic condition, or an intervention. It directs attention; it does not replace the mechanisms that act on what attention reveals.
+HEE is the capacity lens informed by economic questions. **OEOS** is the proposed operating architecture; **HEMS**, **HEA**, **HERF**, and **HEDP** are Human Energy and capability-management components documented within the Core. These are proposed constructs, not validated systems. 3C is a lens for attention and inquiry, not an operating system, a diagnostic condition, or an intervention. It directs attention; it does not replace the mechanisms that act on what attention reveals.
 
 | Related element | Its role | 3C boundary |
 | --- | --- | --- |
@@ -428,101 +447,43 @@ Some elements are documented within the Core and have no separate repository. Ex
 
 **A leadership prompt [H].** *What context are we looking at, and what question does it make possible?* Then: what is primary, what is still open, what is Unknown, and what evidence would change the choice?
 
-## Relationship to the AKG practice record
+## Relationship to the HEE Case Studies practice record
 
-The [AKG Record](https://github.com/titumozammel/hee-case-studies) describes six author-reported interventions associated with HEE’s development and notes that the cases also reflect the 3C lens. That is a retrospective reading. The record does not document which context was examined first in any case, how any condition was classified, or any comparison with another lens, and it was not designed to test 3C. Where another document lists the contexts with arrows, read them as three parallel lenses, not a sequence.
+Readers are invited to recognize HEE’s questions and reasoning in the author’s practice cases, consider what fits their own context, and apply it with proportionate evidence and judgment.
+
+The [HEE Case Studies](https://github.com/titumozammel/hee-case-studies) gives eight examples from the author’s experience (one at RR Transport, one at Bismillah Transport, and six at AKG). HEE was not named when they happened. The author reads the cases as also reflecting the 3C lens. That is a retrospective reading. The record does not document which context was examined first in any case, how any condition was classified, or any comparison with another lens, and it was not designed to test 3C. Where another document lists the contexts with arrows, read them as three parallel lenses, not a sequence.
 
 Do not use the cases to claim that the three contexts are distinct, that assessors can classify them reliably, or that choosing a context improved any decision. They can motivate a study; they cannot validate 3C.
 
 The author remains Chief Innovation Officer at AKG. His operational involvement and originator role are material to interpreting the practice accounts. Research use requires appropriate authority, confidentiality, provenance, and access arrangements; no access is implied here.
 
-## Theory and contribution
+<a id="theory-and-contribution"></a>
 
-*For readers who want the positioning argument; owners can skip to the research agenda.* Throughout this section, “explicitly includes” describes 3C’s content; it does not claim that the element is absent from the established approach, which is what the literature-positioning test is for. 3C does not claim that examining sources, dependencies, or constraints is newly discovered. Each orientation has established antecedents, and the proposed contribution is how the three are positioned and combined as parallel possibilities for attention. 3C is informed by established traditions **[E/A]**:
+## Related approaches
 
-- **Theory of Constraints.** Eliyahu Goldratt’s Theory of Constraints holds that system performance can be limited by a constraint and that improvement should focus on it, with a cycle that identifies the constraint, exploits it, subordinates other activity to it, elevates it where necessary, and repeats. *TOC asks* what limits the system. *3C keeps that question* as its Constraint context, *explicitly includes* a test of whether the limit is legitimate, avoidable, or only believed, and treats the Constraint as one of three contexts rather than the whole approach. 3C does not claim superiority over or replacement of TOC.
-- **Root cause analysis.** Kaoru Ishikawa’s cause-and-effect approach and methods such as the 5 Whys investigate causal conditions rather than symptoms. *RCA asks* what causes the problem. *3C’s Source context shares that orientation* and *explicitly includes* two further contexts and a record of the alternatives kept open. **Source is not synonymous with root cause:** it names what generates or sustains the condition, while RCA is a broader family of methods. A condition may have a Source while the more important issue lies in a Dependency or Constraint.
-- **Critical path and dependency analysis.** The Critical Path Method (Kelley and Walker) gives formal attention to dependencies among activities and their effect on timing. *CPM asks* how activities depend on one another and what that does to the schedule. *3C’s Dependency context draws on the same concern* and *explicitly applies it* to organizational conditions such as decisions, approvals, handoffs, access, information, authority, and systems. CPM concerns project activities and schedules; 3C does not replace it.
-- **Problem formulation and reframing.** Schön (1983), Volkema (1983), and Baer, Dirks, and Nickerson (2013) are candidate starting points for work on how problems are framed before they are solved. *That literature asks* how the framing of a problem shapes what is seen and done. *3C’s premise, that context changes the question,* sits in this territory, and its relevance and fit must be checked in a focused synthesis; these works do not establish that 3C’s prompts are novel or effective. As the author reads Schön, practice begins with problem setting: deciding what to treat as the problem and which things to attend to, before problem solving can start. 3C shares that starting point. 3C’s proposed operational emphasis is to offer three named lenses (Source, Dependency, Constraint) as parallel prompts, with a legitimacy check and a record of alternatives kept open; whether that offering adds anything to problem setting as Schön describes it is a question for the literature-positioning test.
+3C's three questions are close to well-known approaches: the Theory of Constraints (the Constraint context), root cause analysis (the Source context), critical path and dependency analysis (the Dependency context), and work on how problems are framed before they are solved. 3C does not claim these ideas are new, and it has not been compared with them in a fair test. Use 3C together with any of them where they fit.
 
-The syntheses are the author’s reading of these traditions **[A]**, not a literature review. “Explicitly includes” describes 3C’s content; whether those elements are absent from the established approaches is what the literature-positioning test is for.
+3C adds a narrow claim **[P]**: looking at Source, Dependency, and Constraint side by side, with a legitimacy check and a record of alternatives kept open, may help before a familiar lens is chosen by habit. This claim is untested. If the three contexts cannot be told apart or classified reliably, 3C is best used as a set of question prompts.
 
-The proposed contribution **[P]** is narrow: a context-selection discipline, treating Source, Dependency, and Constraint as parallel possibilities before defaulting to a familiar lens, with an explicit legitimacy check and a record of alternatives kept open. Whether this adds decision value beyond constraint management, causal analysis, and dependency analysis must be tested against credible alternatives with comparable evidence and effort.
+The comparison questions and unverified reading leads are in [Research notes](https://github.com/titumozammel/human-energy-economics/blob/HEAD/RESEARCH_NOTES.md#related-approaches-and-comparison-questions). They are not evidence for 3C.
 
-Source, Dependency, and Constraint may overlap substantially with established lenses and with one another. 3C does not presently show that they are distinct constructs. If the tests below find they collapse, narrow 3C to a set of question prompts. The claim that would then survive is narrower: the legitimacy check and the record of alternatives kept open, as good practice rather than a distinct framework. The positioning argument ends here; whether the combination is novel is what the literature-positioning test in [Research agenda and tests](#research-agenda-and-tests) is for.
+<a id="research-agenda-and-tests"></a>
 
-| Approach | Primary starting point | Proposed 3C distinction (to be tested, not established) |
-| --- | --- | --- |
-| Traditional problem solving | The problem | Starts from a context-selection question |
-| Process improvement | The process | Does not assume the process is the correct unit of inquiry |
-| Lean and waste reduction | Waste or non-value activity | Starts from a context question rather than a waste classification; the two may overlap |
-| Automation | The activity | Asks whether the activity should exist in this form before automating |
-| Root cause analysis | A cause | Treats Source as one lens beside Dependency and Constraint |
-| Theory of Constraints | The system constraint | Constraint is one of three contexts, with a legitimacy test |
-| Delegation and empowerment | Decision authority | Examines the Dependency before assuming empowerment is the answer |
-| Strategic planning | Objectives and position | Concerns the organizational context affecting application and execution |
-| OSF | Unnecessary recurring operational demand | OSF decides whether demand should exist; 3C contextualizes it |
-| 5R | Disposition | 3C indicates where attention may belong; 5R determines disposition |
+## Open questions
 
-**Research versus practice.** A heuristic may help structure inquiry without being a validated causal model. Retain, merge, narrow, or retire labels when evidence does not support their intended role.
+These questions are still open. Each needs a fair test before 3C can claim more than practice.
 
-**References.** Goldratt, E. M., & Cox, J. (1984). *The Goal: A Process of Ongoing Improvement*. North River Press. · Ishikawa, K. (1972, English edition). *Guide to Quality Control*. Asian Productivity Organization. · Kelley, J. E., Jr., & Walker, M. R. (1959). Critical-path planning and scheduling. *Proceedings of the Eastern Joint Computer Conference*, 160–173. · Schön, D. A. (1983). *The Reflective Practitioner*. Basic Books. · Volkema, R. J. (1983). Problem formulation in planning and design. *Management Science, 29*(6), 639–652. · Baer, M., Dirks, K. T., & Nickerson, J. A. (2013). Microfoundations of strategic problem formulation. *Strategic Management Journal, 34*(2), 197–214. See the [HEE Core](https://github.com/titumozammel/human-energy-economics) for its broader evidence map. These references establish antecedents, not validation of 3C.
+- Can two people classify the same case as Source, Dependency, or Constraint in the same way?
+- Are the three contexts different enough to keep as three?
+- Does looking at the contexts first lead to better questions or choices than a root cause analysis or the Theory of Constraints, with equal time and information?
+- Does the legitimacy check protect necessary controls from being removed by mistake?
+- Can readers find what they need faster in this guide?
 
-## Research agenda and tests
+The study designs, test tables, coding sheet, reliability procedure, and what would narrow or retire 3C are in Research notes: [3C: research agenda and tests](https://github.com/titumozammel/human-energy-economics/blob/HEAD/RESEARCH_NOTES.md#3c-research-agenda-and-tests). You do not need them to use 3C. To try 3C in your own setting now, use the learner exercise in [Go further](#go-further).
 
-The following are proposed 3C study questions, **not newly registered Core propositions**. References to P10, P12, and P15 indicate links to existing Core tests, not a claim that these studies have occurred or been preregistered.
+<a id="context-coding-sheet-and-first-reliability-check"></a>
+The coding sheet and first reliability check are in Research notes: [3C coding material](https://github.com/titumozammel/human-energy-economics/blob/HEAD/RESEARCH_NOTES.md#context-coding-sheet-and-first-reliability-check).
 
-**Which test to run first.** *Context classification reliability*, using the [coding sheet](#context-coding-sheet-and-first-reliability-check), is a sensible first study because several tests assume the labels can be used consistently. It is not a precondition for all of them: reader utility and comprehension of the prompts can be tested independently, and the prompts might prove useful even if exclusive primary-context labels turn out to be unreliable. The *literature-positioning* test is desk-based and can run in parallel.
-
-**P12 gate rule.** Any empirical study or pilot intended to generate evidence that context-first question formulation improves diagnosis or intervention selection must satisfy the Core’s P12 literature-synthesis gate, whatever the study is called. That includes the *incremental diagnostic value* study below when it tests that mechanism, and the *legitimacy protection* study when it is used to claim that context-first framing improves intervention selection. Reliability and comprehension studies can examine whether readers understand and apply the prompts without claiming improved diagnosis.
-
-| Test | Core proposition | Design and measures | Evidence supporting a bounded claim | Evidence weakening or narrowing it |
-| --- | --- | --- | --- | --- |
-| Context classification reliability | None: 3C-specific (parallels P11; the Core’s §8 candidate procedure) | Independent assessors receive the same case packet and classify the primary context and any secondary contexts before discussion; allow Mixed and Unknown; report raw and chance-corrected agreement on the primary label and agreement on the set of contexts named, with intervals; pre-register thresholds | Agreement exceeds a pre-specified threshold | Adequately documented cases cannot be classified reliably; revise definitions or reduce 3C to prompts |
-| Distinctness of the contexts | None: 3C-specific | For the same packets, have each independent assessor state, **before naming any primary context,** the evidence each of the three contexts would prompt them to seek (a within-assessor comparison, so the similarity reflects the contexts and not an assessor’s prior choice); code each request into an evidence-type list fixed before rating (recurrence and upstream-input records; queue, waiting, and handoff records; rule-purpose, owner, and loss-history records; resource and system-limit records; and other, reported separately), with two coders applying the list independently, a tie-breaking rule fixed before rating, and results reported with and without the “other” category; for each packet compute the Jaccard similarity between the sets of evidence types the three contexts prompt, report the mean and range, and report agreement between assessors on a three-way judgment (*distinct / overlapping / indistinguishable*) for each pair of contexts; pre-specify and justify the thresholds before analysis (for example, illustratively, a mean Jaccard similarity below 0.5 read as distinct, above 0.8 as overlapping, and values between as inconclusive; these numbers are not validated and should be set from pilot data). Because assessors trained on 3C may produce evidence requests that reflect the training, and may differentiate them to perform the expected distinction (a demand-characteristics threat), add a comparison arm of naive assessors who receive only the three governing questions and are not told the purpose of the study, and blind the coders to arm; report both arms and examine whether differences reflect learning, demand characteristics, or instruction differences; the comparison alone cannot distinguish these explanations | The contexts produce meaningfully different questions and evidence requests | The requests converge or the labels are used interchangeably; collapse the contexts into one prompt set |
-| Question formulation | P12 (gated on the focused literature synthesis) | Follow P12: compare 3C prompts with an alternative structured diagnostic prompt of comparable length and specificity, using the same case evidence, blinded independent experts, and a pre-agreed rubric; sample size from a power analysis | Context-derived questions are rated more relevant and better fitted to the evidence | No difference above the pre-specified minimum meaningful effect |
-| Incremental diagnostic value | None: 3C-specific (relates to P12; gated as above) | Compare 3C-guided inquiry with a named, versioned comparator using equal information, attention, and expertise: **primary:** a structured root cause analysis (5 Whys with a cause-and-effect diagram); **secondary:** the Theory of Constraints focusing steps. Experts are selected by a documented rule (relevant experience, no role in 3C), blinded to which approach produced each plan, and rate diagnostic accuracy, evidence fit, and intervention fit against a rubric fixed before review: each dimension has written anchors at every scale point (for example a five-point scale), is rated independently by at least two experts, and is reported with an inter-rater reliability coefficient and interval, with disagreements recorded and the rubric versioned before main-study ratings | Consistent, justified differences in diagnoses or evidence requests | No meaningful difference; narrow novelty to a context-selection prompt |
-| Legitimacy protection | None: 3C-specific | Use vignettes that embed a protective control and a genuinely unnecessary one; size the vignette set in advance; fix each vignette’s necessary or unnecessary status by a documented criterion or independent expert agreement before testing; compare how often each approach proposes removing the necessary control and how often it fails to flag the unnecessary one. Vignettes are static and low-stakes, without accountability, time pressure, or organizational politics, so a result bounds the claim to vignette conditions; a follow-up field study in real decisions, with its own ethics, access and governance arrangements, would be needed before any wider claim | Fewer wrongful removals without missing unnecessary conditions | No difference under an adequate test; revise the claim that context-first protects necessary conditions |
-| Literature positioning | None: 3C-specific (unowned; parallels the P12 synthesis) | A documented, protocol-based review of constraint management, causal analysis, dependency analysis, and problem formulation; two independent coders map each 3C element and question to the nearest established construct, with the search strategy and disagreements recorded | Documented gaps: at least one 3C element (parallel treatment of the three contexts, the legitimacy check, the record of alternatives) has no close established equivalent | Two or more independent coders map every 3C element onto an existing construct with agreement above a pre-specified threshold; narrow 3C to a context-selection prompt |
-| Reader utility | P15 | Representative role-based tasks using this document versus a named comparator (for example the Core README sections on the same task, or a plain-language one-page summary); predefine the comparator, a completion-time measure, and a blinded quality rubric before rating | Faster answers without unacceptable quality loss | Speed worsens or important answers cannot be found; revise routing |
-
-Use pilot work where needed to refine instruments and estimate design parameters. Any pilot testing the P12 mechanism remains subject to the literature-synthesis gate. Each test pre-specifies its own decision rules before data are examined: a threshold, an interval, and the action each outcome triggers. The numerical examples above are illustrative, not adopted thresholds. Use separate pilot evidence and substantive justification to set decision rules, then fix them before examining the main-study data.
-
-**An illustrative decision rule [Illustrative].** For the classification reliability test, a protocol might state before rating: distinguish three outcomes. If the whole interval for chance-corrected agreement on the primary label lies below the pre-specified threshold, that is evidence of inadequate reliability: report 3C as a set of prompts and do not report context labels as findings. If the interval spans the threshold, the result is inconclusive for lack of precision: report the result as inconclusive; any additional sampling should follow a pre-specified extension or a new study. If the lower bound is at or above the threshold, that supports acceptable reliability for these packets and raters: proceed to the distinctness test. The threshold, sample size, and coefficient are set from pilot evidence and recorded in the study protocol before the main study begins; no value is adopted here.
-
-**What would retire or narrow 3C.** This is a document-level view; the Core README’s [framework-level table](https://github.com/titumozammel/human-energy-economics#what-would-reduce-or-retire-hee-as-a-whole-p) states the consequences for HEE as a whole.
-
-| If a fair test finds | Then |
-| --- | --- |
-| Assessors cannot classify contexts reliably | 3C is a set of prompts, not a classification; do not report context labels as findings |
-| The three contexts cannot be told apart | Collapse them into one prompt set; withdraw the claim that they are distinct dimensions |
-| 3C-guided inquiry does not differ from a structured root cause analysis | 3C is a context-selection prompt and a legitimacy check rather than a new approach |
-| Context-derived questions are no better than a generic template (P12 null) | Withdraw the claim that context changes the question to better effect; keep the prompts as optional |
-| Context-first does not reduce wrongful removal of necessary conditions | Keep the legitimacy check as good practice; withdraw the claim that 3C provides it |
-
-**Minimum study protocol.** Follow the eight-item protocol in [HEEn](https://github.com/titumozammel/human-energy-enablement#minimum-study-protocol): claim, unit and setting; operational definitions; comparison; outcomes; design; decision rules; governance; and registration and reporting. A sufficiently precise null or contrary result after a fair test should narrow or reject the specified claim. Do not rescue a failed claim by changing definitions after seeing outcomes. See also the Core’s [falsification summary](https://github.com/titumozammel/human-energy-economics#falsification-summary-where-to-start-p).
-
-### Context coding sheet and first reliability check
-
-This is a starter instrument **[P]** for the context classification test. All packets are **[Illustrative]** and show how the check works; they are not findings. Seven packets are enough to train raters and pilot the sheet, not to estimate reliability. Size the sample in advance from the chosen coefficient, the target interval width, and the expected agreement, and report the calculation; this document sets no number, because the inputs depend on pilot data.
-
-**Rating sheet (one row per packet and rater).** Record: packet ID; rater; the primary context (*Source / Dependency / Constraint / Mixed / Unknown / Outside 3C*); any secondary contexts; confidence; the evidence cited; whether a causal explanation is established (*yes / partly / no / Unknown*); what evidence each context would prompt the rater to request; and the legitimacy of the condition (*legitimate / unnecessary / Unknown*). Raters work independently and do not discuss packets until agreement has been computed.
-
-**Provisional coding rule [P].** The primary context is the one whose governing question the packet’s evidence most directly supports a defensible answer to, not the one the rater finds most plausible. Code *Mixed* when two contexts are supported about equally, *Unknown* only when the packet does not support even which lens applies, and *Outside 3C* when the explanation lies in an external or specialist domain that 3C does not explain. Separate **which lens applies** from **whether a causal explanation is established**: where a lens clearly applies but the cause is not established, code the lens and record the explanation as Unknown. Revise the rule if raters cannot apply it, and version every revision. The sheet records the contexts the evidence supports; the next inquiry priority is a separate decision and is not part of the reliability rating.
-
-| ID | Case packet | What it is designed to test |
-| --- | --- | --- |
-| V1 | The same billing error is corrected by hand every month; the upstream data step has not changed | A clear Source |
-| V2 | Purchase orders wait for one approver; waits lengthen when she is absent | A clear Dependency |
-| V3 | Daily throughput is capped by a regulator’s single inspection slot per day | A legitimate Constraint (code legitimacy separately) |
-| V4 | Refund requests above a limit both return after earlier errors and wait for one approver; the limit’s purpose is not recorded | Mixed, with an Unknown legitimacy |
-| V5 | Support tickets escalate to level 3; the reasons for escalation are not recorded | A Dependency lens applies; the cause is Unknown, and Unknown is not forced onto the lens |
-| V6 | The quarterly forecast is late; interviewees blame the data feed, the approval, and unclear priorities | Mixed or Unknown, testing forced choice |
-| V7 | Orders fall because a major customer left the market | Outside 3C’s explanatory scope |
-
-**Worked coded case [Illustrative]: V4.** Both raters receive the same packet: eight weeks of refund records, queue records for the approver, and the note that the limit’s purpose is not recorded. *Rater A:* primary context Dependency (waits track the single approver’s absence, a measured link); secondary Source (an estimated 40% of above-limit requests follow earlier errors); Constraint lens applies, with legitimacy and causal contribution remaining Unknown; causal explanation established: partly; legitimacy of the limit: Unknown; evidence each context would prompt: Source, classify the cause of each above-limit request; Dependency, compare waits with and without the approver; Constraint, ask the risk owner for the limit’s purpose. *Rater B:* primary context Mixed (Source and Dependency supported about equally); Constraint lens applies, with legitimacy and causal contribution remaining Unknown; same legitimacy and explanation entries; the same three evidence requests. *Reconciliation, after agreement is computed:* the raters agree on the contexts named and on Unknown legitimacy but disagree on the primary label, because the Source evidence is an estimate from a 50-request sample and the Dependency evidence is a record. The disagreement is recorded as one on how to weigh estimated against measured evidence, not as an error. The packet is flagged for a follow-up that would resolve it: classify every above-limit request. Because the two raters’ evidence requests match, they agree on what to do next even though the primary labels differ. *Next step:* both would take the Establish route, classifying every above-limit request, with a named owner and a decide-by date.
-
-**First reliability procedure [P].** (1) Pre-specify the threshold, the sample size, and the coefficients before rating. (2) Train raters on three packets; do not reuse them for the estimate. (3) Rate fresh packets independently, giving every rater the same evidence, with *Mixed*, *Unknown*, and *Outside 3C* allowed and counted as categories. (4) Report raw agreement, a chance-corrected coefficient (for two raters, Cohen’s kappa), and an interval for the primary label, and separately the agreement on the set of contexts named. (5) Report disagreement on the primary label as disagreement: agreement on the next evidence to collect is useful in practice but is not evidence of classification reliability. Only then discuss disagreements, revise the rule, and record the version. (6) Re-rate a fresh set under the revised rule. (7) Elicit each rater’s evidence requests for all three contexts before the primary label is recorded, then compare them, because raters can agree on a label and still ask for different evidence. For example (illustrative only), raw agreement of 0.75 and chance agreement of 0.295 give kappa = (0.75 − 0.295) ÷ (1 − 0.295) ≈ 0.65; the full arithmetic with an interval is in the [worked reliability example in OSF](https://github.com/titumozammel/operational-silence-framework#necessity-coding-pack-and-first-reliability-check); the numbers there are illustrative and carry no evidence about 3C.
 
 ## Go further
 
@@ -533,7 +494,6 @@ Choose the destination that answers your next question. You need not read every 
 | [Author GitHub profile](https://github.com/titumozammel) | Where should I start across the author’s work? |
 | [Human Energy Economics](https://github.com/titumozammel/human-energy-economics) | How do I connect question, method, evidence, decision, and follow-up across the full capacity lens? |
 | [Operational Silence Framework](https://github.com/titumozammel/operational-silence-framework) | Does this recurring demand need to exist in this form? |
-| [3C Strategic Approach](https://github.com/titumozammel/3c-strategic-approach) | Where should I look: Source, Dependency, or Constraint? |
 | [5R Cascade Framework](https://github.com/titumozammel/5r-cascade-framework) | Should recurring demand be removed, reduced, replaced, re-engineered, or retained? |
 | [Human Energy Enablement](https://github.com/titumozammel/human-energy-enablement) | Which conditions prevent existing capability from being applied? |
 | [Execution Excellence System](https://github.com/titumozammel/execution-excellence-system) | What prevents reliable execution, and how do we fix it and make it hold? |
@@ -565,7 +525,7 @@ This nine-level progression is retained solely to document an earlier formulatio
 
 **Author position and disclosure.** The author originated HEE and 3C, serves as Chief Innovation Officer at AKG (Abul Khair Group), Bangladesh, where part of the practice record originated, and has a commercial and professional interest in how HEE and 3C are received. Practice observations from AKG are author-reported, not independent assessment.
 
-**A note from the author.** HEE comes from my life journey: my experience, knowledge, and wisdom, developed across Russia, Nigeria, and Bangladesh. In my own practice I have seen results from it (author-reported; not independently verified). Business–IT alignment (Business → IT → Business) and convergence (IT → Business → IT) are two examples of where I applied this practice. Whether to apply HEE in your situation is entirely your choice. If you would like to discuss your case, or if you applied HEE and did not see the result you expected, I would be glad to hear from you. You are welcome to write to [mozammel@ovinabo.com](mailto:mozammel@ovinabo.com).
+**A note from the author.** HEE comes from my life journey: my experience, knowledge, and wisdom, developed across Russia, Nigeria, and Bangladesh. In my practice, context guided how I solved problems, handled situations, planned, set strategy and priorities, made decisions, and filtered the concerns that materially matter. HEE comes from that journey. I noticed what was happening, solved and handled it, and kept the results consistent. I always began with the context and the decision point, and asked which approach fits. I focus on people’s capability, capacity, and enablement. I did not call this HEE when I did the work. In 2026 I organized and scoped my experience, knowledge, and wisdom as HEE. Many of us have learned a lot of management thought and still find it hard to succeed consistently in real work. HEE is my practice-driven attempt to help. In my own practice I have seen results from it (author-reported; not independently verified). I report the results of my own practice; they may not be repeated in your setting. Please test HEE for yourself, in proportion to the stakes and with the safeguards you need. You decide. Business–IT alignment (Business → IT → Business) and convergence (IT → Business → IT) are two examples of where I applied this practice. Whether to apply HEE in your situation is entirely your choice. If you would like to discuss your case, or if you applied HEE and did not see the result you expected, I would be glad to hear from you. You are welcome to write to [mozammel@ovinabo.com](mailto:mozammel@ovinabo.com).
 
 ## License
 
