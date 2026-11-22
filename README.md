@@ -89,7 +89,7 @@ When several things seem wrong, the hardest question is where to look first. Thi
 
 ## HEE in four questions
 
-**1. What is HEE?** Human Energy Economics (HEE) is a [practice-driven](https://github.com/titumozammel/human-energy-economics#4-core-definitions) management approach to organizational capacity and sustainable execution. It is a capacity lens (a way of looking at capacity) informed by economic questions about scarcity, opportunity cost, renewal, and future value. The 3C Strategic Approach (3C) is the approach for deciding where to look, at a Source, a Dependency, or a Constraint, before choosing what to change.
+**1. What is HEE?** Human Energy Economics (HEE) is a [practice-driven](https://github.com/titumozammel/human-energy-economics#4-core-definitions) management approach to execution and the capacity needed for tomorrow. It is a capacity lens (a way of looking at capacity) informed by economic questions about scarcity, opportunity cost, renewal, and future value. The 3C Strategic Approach (3C) is the approach for deciding where to look, at a Source, a Dependency, or a Constraint, before choosing what to change.
 
 **2. What does HEE contribute?** One connected way to ask what limits execution, what evidence supports the answer, and whether others can review the decision. It keeps two judgments separate: was the capacity spent *Justified?*, and will the next cycle’s demand be *Covered?* Whether this adds value beyond existing approaches remains open to independent testing. 3C adds three parallel lenses for framing a condition before a response is chosen.
 
