@@ -390,7 +390,7 @@ The principle is **question before optimization**, a heuristic and not a law. Op
 | Condition → usable capacity | A redesigned approval releases waiting time and rework | Queue and time records; check whether capacity was actually released, where it went, and what workload changed |
 | Usable capacity → EX | Less waiting and rework reduce avoidable friction and restore some autonomy | Confidential accounts and escalation records; check workload, leadership, or pay changes |
 | EX and application → CX | More timely, consistent work reaches customers | Turnaround, quality, complaints; check customer mix and pricing changes |
-| CX and EX → Sustainable Growth | Results are repeated without hidden overtime or depleted reserves | Repeated Two Checks, cost, rework, and wider consequences over time |
+| EX and CX → Sustainable Growth | Results are repeated without hidden overtime or depleted reserves | Repeated Two Checks, cost, rework, and wider consequences over time |
 
 Investigation may begin with a CX or EX signal and work back toward possible organizational conditions. That direction of inquiry does not establish causation; each proposed link still requires evidence and consideration of rival explanations. Economic conditions, competitor moves, leadership changes, and pricing may produce similar signals.
 
