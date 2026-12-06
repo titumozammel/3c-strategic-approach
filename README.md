@@ -1,6 +1,6 @@
 # 3C Strategic Approach
 
-## Context changes the question. Look before you decide what to change.
+## Context changes the question. What might it reveal before a change is considered?
 
 **Md. Mozammel Hoque**  
 *Independent Management Researcher · Originator of Human Energy Economics (HEE)*
@@ -9,31 +9,33 @@
 **Initial publication date: 31 October 2026**  
 [HEE Core](https://github.com/titumozammel/human-energy-economics) · [Author profile](https://github.com/titumozammel) · [HEE Case Studies](https://github.com/titumozammel/hee-case-studies) · [OSF](https://github.com/titumozammel/operational-silence-framework) · [3C](https://github.com/titumozammel/3c-strategic-approach) · [5R Cascade](https://github.com/titumozammel/5r-cascade-framework) · [HEEn](https://github.com/titumozammel/human-energy-enablement) · [EES](https://github.com/titumozammel/execution-excellence-system)
 
-**In 60 seconds.** A slow queue, a missed target or a repeated complaint can have different explanations. 3C offers three lenses: Source—what generates it; Dependency—what it depends on; Constraint—what restricts action. Examine the evidence before deciding what, if anything, should change. → [Use it today](#use-it-today)
+**In 60 seconds.** A slow queue, a missed target or a repeated complaint can have different explanations. 3C offers three lenses: Source—what generates it; Dependency—what it depends on; Constraint—what restricts action. The evidence can inform what, if anything, should change. → [A situation to consider](#use-it-today)
 
-> **Status.** 3C comes from the author’s practice. Examples marked [Illustrative] are invented. Author-reported results have not been independently verified. Try it in your context, and tell the author what you find.
+> **Status.** 3C comes from the author’s practice. Examples marked [Illustrative] are invented. Author-reported results have not been independently verified. You are welcome to examine whether it fits your context, and to tell the author what you find.
 
-**Start here:** **[Use it today](#use-it-today)** is the front door: three questions and a worked example. Then use the [Reader’s guide](#readers-guide) for your role, or [Find your question](#find-your-question). The other sections, such as [Status and evidence](#status-and-evidence), [Definitions](#definitions-and-distinctions), [Open questions](#research-agenda-and-tests), and [License](#license), are reached from these.
+**A possible starting point:** **[A situation to consider](#use-it-today)** is the front door: three questions and a worked example. Other possible entry points include the [Reader’s guide](#readers-guide) for your role, or [Find your question](#find-your-question). The other sections, such as [Status and evidence](#status-and-evidence), [Definitions](#definitions-and-distinctions), [Open questions](#research-agenda-and-tests), and [License](#license), are reached from these.
 
 3C is readable on its own; cross-references exist because it is one of a family of companion frameworks, not a comprehensive method.
 
-## Use it today
+<a id="use-it-today"></a>
 
-You do not need to know the rest of HEE to use this card. Start with one situation from your own work.
+## A situation to consider
 
-**Use it when:** many things seem wrong and you do not know whether to look at where the problem comes from, what it depends on, or what blocks it.
+This short section offers questions and an invented example. It can be read independently of the rest of HEE.
 
-**Start with context:** When does the problem occur, what is it about, and where does it sit? The answers frame where you apply the three lenses: Source, Dependency, and Constraint. ([Start with your context](https://github.com/titumozammel/human-energy-economics#start-with-your-context-when-what-and-where))
+**Where it may fit:** many things seem wrong and you do not know whether to look at where the problem comes from, what it depends on, or what blocks it.
 
-**Ask:**
+**Context to consider:** When does the problem occur, what is it about, and where does it sit? The answers frame where you apply the three lenses: Source, Dependency, and Constraint. ([Start with your context](https://github.com/titumozammel/human-energy-economics#start-with-your-context-when-what-and-where))
+
+**Questions to consider:**
 
 1. **Source:** Why does this keep arising?
 2. **Dependency:** Why does action depend on someone or something else?
 3. **Constraint:** What is preventing effective action?
 
-**First step this week:** Write the problem in one sentence. Then write what creates it, what action depends on, and what limits action. One line each.
+**A possible first step:** One sentence about the problem: what creates it, what does action depend on, and what limits action?
 
-**You get:** a choice about where attention should go first, made before you decide what to change.
+**What you may find:** a choice about where attention should go first, made before you decide what to change.
 
 ### Explained by example **[Illustrative]**
 
@@ -54,11 +56,11 @@ You do not need to know the rest of HEE to use this card. Start with one situati
 
 **What I would check next cycle.** Did the nine days fall? Did the control still do its job?
 
-**Where it does not fit:** if the problem is already clear and has an owner, 3C adds little. Fix it. 3C helps with where to look; it does not carry out the change.
+**Where it does not fit:** where the problem is sufficiently understood and an authorized response is already clear, further 3C inquiry may add little. 3C helps with where to look; it does not carry out the change.
 
-**A useful next step:** before you act, check your decision against the four [Decision Point](#the-decision-point) assessments; afterwards record in a few lines what you saw, what you changed, and what you will check next cycle, then look again.
+The four [Decision Point](#the-decision-point) assessments offer another perspective. A brief review note could capture observations, changes and questions for the next cycle.
 
-**Go deeper:** [The three contexts](#the-three-contexts) · [The Decision Point](#the-decision-point) · [One case from question to review](#one-case-from-question-to-review)
+**Further exploration:** [The three contexts](#the-three-contexts) · [The Decision Point](#the-decision-point) · [One case from question to review](#one-case-from-question-to-review)
 
 **Not sure this is the right tool?** [Find your situation](https://github.com/titumozammel/human-energy-economics#find-your-situation) lists six situations and the tool for each. · [HEE Core](https://github.com/titumozammel/human-energy-economics)
 
@@ -71,19 +73,19 @@ When several things seem wrong, the hardest question is where to look first. Thi
 | Audience | What you can take away | Start here | First useful step | Suggested time |
 | --- | --- | --- | --- | --- |
 | **Board and audit committee** | A question to ask when a problem is described as one thing but may be another | [Owner view: one page](#owner-view-one-page). Then skim: [Legitimate conditions and necessary controls](#legitimate-conditions-and-necessary-controls) | Ask which lens was applied, what evidence supports it, and what remains Unknown | 10 min |
-| **CEO, C-suite, and owners** | A way to decide where to look first when several things seem wrong | [Use it today](#use-it-today), [Owner view: one page](#owner-view-one-page). Then skim: [The three contexts](#the-three-contexts) | Describe one signal without a cause, then apply the three lenses | 15 min |
+| **CEO, C-suite, and owners** | A way to decide where to look first when several things seem wrong | [A situation to consider](#use-it-today), [Owner view: one page](#owner-view-one-page). Then skim: [The three contexts](#the-three-contexts) | Describe one signal without a cause, then apply the three lenses | 15 min |
 | **Operations managers and team leaders** | Three named lenses (Source, Dependency, Constraint) for a recurring problem | [3C in practice: four short cases](#3c-in-practice-four-short-cases), [Choosing a context](#choosing-a-context). Then skim: [Questions before optimization](#questions-before-optimization) | Pick one recurring problem and record why each lens may or may not apply | 25 min |
 | **Practitioners and consultants** | A context-selection discipline that stays separate from causal conclusions | [Choosing a context](#choosing-a-context), [One case from question to review](#one-case-from-question-to-review). Then skim: [Working principles](#working-principles), [What 3C can and cannot say about capacity, Human Energy, and experience](#what-3c-can-and-cannot-say-about-capacity-human-energy-and-experience) | Run the choice-of-context steps on a live case and keep the alternatives open | 40 min |
 | **Researchers** | Open questions and how 3C could be tested | [Open questions](#research-agenda-and-tests), then [3C: research agenda and tests](https://github.com/titumozammel/human-energy-economics/blob/HEAD/RESEARCH_NOTES.md#3c-research-agenda-and-tests) in Research notes | Choose one open question and plan a fair test | 30 min |
-| **New to HEE** | What a lens is, and why a lens is not a cause | [Use it today](#use-it-today), [The three contexts](#the-three-contexts). Then skim: [HEE in four questions](#hee-in-four-questions) | Read the worked example and name one signal of your own | 10 min |
+| **New to HEE** | What a lens is, and why a lens is not a cause | [A situation to consider](#use-it-today), [The three contexts](#the-three-contexts). Then skim: [HEE in four questions](#hee-in-four-questions) | Read the worked example and name one signal of your own | 10 min |
 
 *Times are suggestions, not measurements. The first useful step is a suggestion; the decision stays yours.*
 
 **Also useful for any role:** [The Decision Point](#the-decision-point) for judging a decision, and [HEE in four questions](#hee-in-four-questions) for the HEE frame before the detail here.
 
-**First step for every role:** write one line each for your Time, Object, and Location ([Start with your context](https://github.com/titumozammel/human-energy-economics#start-with-your-context-when-what-and-where)), then use the role row that fits.
+**A possible starting point for any role:** a brief line each for Time, Object and Location ([Start with your context](https://github.com/titumozammel/human-energy-economics#start-with-your-context-when-what-and-where)), then the role row that fits.
 
-**Only five minutes?** Read [Use it today](#use-it-today), then [The three contexts](#the-three-contexts).
+**For a brief visit,** [A situation to consider](#use-it-today) and then [The three contexts](#the-three-contexts) offer a possible starting point.
 
 **You can defer on a first reading:** the appendix on the descriptive progression, the Related approaches note, and the Open questions, unless you are a researcher. Read the evidence-status summary before applying the guidance.
 
@@ -135,7 +137,7 @@ Read in sequence only if useful. Follow the question map when you have a specifi
 
 **Speed [H].** Rigor scales with the stakes. For an urgent, reversible decision, ask the three questions once, take a reversible first step with a stop rule written beforehand, and record what is Unknown; a full study is not required.
 
-**Ask your team for:** the observation without a cause; the context chosen and the alternatives kept open; what is Unknown; what evidence would change the choice; and an inquiry record that names the decision owner, the evidence deadline, and the review date.
+**Questions for a team conversation:** the observation without a cause; the context chosen and the alternatives kept open; what is Unknown; what evidence would change the choice; and an inquiry record that names the decision owner, the evidence deadline, and the review date.
 
 **Disagreement about which context is primary matters less than agreement about what evidence to collect next.** In the coding example below, two raters differ on the primary label yet request the same three pieces of evidence.
 
@@ -145,9 +147,9 @@ What 3C has and has not shown is in the [evidence status](#status-and-evidence) 
 
 ## Find your question
 
-| Question | Primary function | Asked by | Answered in | Decision it unlocks |
+| Question | Primary function | Asked by | Answered in | Decision it may inform |
 | --- | --- | --- | --- | --- |
-| Is this the right tool for my situation? | Choose a tool | All readers | [Use it today](#use-it-today): when to use 3C, three questions, and a worked example | Whether to use 3C or open another tool |
+| Is this the right tool for my situation? | Choose a tool | All readers | [A situation to consider](#use-it-today): when to use 3C, three questions, and a worked example | Whether to use 3C or open another tool |
 | What exactly does 3C help me decide? | Define scope | All readers | [Status and evidence](#status-and-evidence); [central question](#the-question-3c-answers) | Whether 3C is a suitable starting point |
 | Is this a Source, a Dependency, or a Constraint problem? | Select a context | Practitioner, manager | [Choosing a context](#choosing-a-context): how to pick a first lens; [the three contexts](#the-three-contexts): signals and the question each lens asks | Which question to ask first and what evidence to seek |
 | Why does this keep happening? | Examine a Source | Practitioner, process owner | [Source](#source): signals that something keeps generating the condition | Whether to trace what generates the condition |
@@ -159,7 +161,7 @@ What 3C has and has not shown is in the [evidence status](#status-and-evidence) 
 | How do four decision concepts apply to context selection? | Separate assessments | Owner, learner, auditor | [Four decision concepts](#the-decision-point) | What to improve and what evidence to review |
 | What do the practice cases establish about 3C? | Judge practice evidence | Researcher, practitioner | [Case studies](#relationship-to-the-hee-case-studies-practice-record) | Whether an example informs a hypothesis or needs a new test |
 | What would support, narrow, or falsify 3C? | Design a fair test | Researcher | [Open questions](#research-agenda-and-tests) | Which study to run and what claim to revise |
-| Which HEE repository should I read next? | Route onward | All readers | [Go further](#go-further), the repository view | Where to continue without reading every repository |
+| Which HEE repository should I read next? | Route onward | All readers | [Further exploration](#go-further), the repository view | Where to continue without reading every repository |
 
 *Not sure where to begin? [Find your situation](https://github.com/titumozammel/human-energy-economics#find-your-situation) lists six situations and the tool for each.*
 
@@ -464,13 +466,15 @@ These questions are still open. Each needs a fair test before 3C can claim more 
 - Does the legitimacy check protect necessary controls from being removed by mistake?
 - Can readers find what they need faster in this guide?
 
-The study designs, test tables, coding sheet, reliability procedure, and what would narrow or retire 3C are in Research notes: [3C: research agenda and tests](https://github.com/titumozammel/human-energy-economics/blob/HEAD/RESEARCH_NOTES.md#3c-research-agenda-and-tests). You do not need them to use 3C. To try 3C in your own setting now, use the learner exercise in [Go further](#go-further).
+The study designs, test tables, coding sheet, reliability procedure, and what would narrow or retire 3C are in Research notes: [3C: research agenda and tests](https://github.com/titumozammel/human-energy-economics/blob/HEAD/RESEARCH_NOTES.md#3c-research-agenda-and-tests). You do not need them to use 3C. To try 3C in your own setting now, use the learner exercise in [Further exploration](#go-further).
 
 <a id="context-coding-sheet-and-first-reliability-check"></a>
 The coding sheet and first reliability check are in Research notes: [3C coding material](https://github.com/titumozammel/human-energy-economics/blob/HEAD/RESEARCH_NOTES.md#context-coding-sheet-and-first-reliability-check).
 
 
-## Go further
+<a id="go-further"></a>
+
+## Further exploration
 
 Choose the destination that answers your next question. You need not read every repository. For a question-first route, see [Find your question](#find-your-question).
 
